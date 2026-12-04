@@ -7,38 +7,42 @@ msgstr ""
 "X-Language: en_US\n"
 "X-Qt-Contexts: true\n"
 "Language: su\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Dwi Ilham Laksana <dwiilham@student.plai.ac.id>\n"
+"Language-Team: Sundanese <https://l10n.opensuse.org/projects/opensuse-"
+"welcome/master/su/>\n"
+"PO-Revision-Date: 2026-12-04 04:13+0000\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: qrc/main.qml:55
 msgctxt "main|"
 msgid "Welcome"
-msgstr ""
+msgstr "Wilujeng sumping"
 
 #: qrc/main.qml:131
 msgctxt "main|"
 msgid "Ahoy, this is openSUSE"
-msgstr ""
+msgstr "Halo! Ieu téh openSUSE"
 
 #: qrc/main.qml:134
 msgctxt "main|"
 msgid "Basics"
-msgstr ""
+msgstr "Dasar-dasarna"
 
 #: qrc/main.qml:135
 msgctxt "main|"
 msgid "Support"
-msgstr ""
+msgstr "Rojongan"
 
 #: qrc/main.qml:138
 msgctxt "main|"
 msgid "Read me"
-msgstr ""
+msgstr "pitunjuk baca"
 
 #: qrc/main.qml:139
+#, fuzzy
 msgctxt "main|"
 msgid "Documentation"
-msgstr ""
+msgstr "Dokuméntasi"
 
 #: qrc/main.qml:140
 msgctxt "main|"
@@ -48,27 +52,27 @@ msgstr ""
 #: qrc/main.qml:143
 msgctxt "main|"
 msgid "Install openSUSE"
-msgstr ""
+msgstr "pasang openSUSE"
 
 #: qrc/main.qml:146
 msgctxt "main|"
 msgid "GNOME Help"
-msgstr ""
+msgstr "pitulung GNOME"
 
 #: qrc/main.qml:147
 msgctxt "main|"
 msgid "Plasma Help"
-msgstr ""
+msgstr "Pitulung Plasma / Rojongan Plasma"
 
 #: qrc/main.qml:148
 msgctxt "main|"
 msgid "Xfce Help"
-msgstr ""
+msgstr "Pitulung Xfce / Rojongan Xfce"
 
 #: qrc/main.qml:149
 msgctxt "main|"
 msgid "MATE Help"
-msgstr ""
+msgstr "Pitulung MATE / Rojongan MATE"
 
 #: qrc/main.qml:150
 msgctxt "main|"
@@ -541,3 +545,7 @@ msgid ""
 "manually vet community repositories, they have built their software against "
 "the latest version of openSUSE and should work."
 msgstr ""
+", anjeun meureun bakal manggihan repositori anu disayagikeun ku komunitas. "
+"Sanajan kami henteu mariksa repositori komunitas sacara manual, aranjeunna "
+"geus nyusun parangkat lunakna dumasar kana vérsi openSUSE panganyarna sarta "
+"kuduna bisa jalan."
