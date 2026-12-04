@@ -7,10 +7,10 @@ msgstr ""
 "X-Language: en_US\n"
 "X-Qt-Contexts: true\n"
 "Language: su\n"
-"Last-Translator: Dwi Ilham Laksana <dwiilham@student.plai.ac.id>\n"
+"Last-Translator: nur hayati <nurhayati-@student.plai.ac.id>\n"
 "Language-Team: Sundanese <https://l10n.opensuse.org/projects/opensuse-"
 "welcome/master/su/>\n"
-"PO-Revision-Date: 2026-12-04 04:13+0000\n"
+"PO-Revision-Date: 2026-12-04 04:14+0000\n"
 "X-Generator: Weblate 2026.12\n"
 
 #: qrc/main.qml:55
@@ -47,7 +47,7 @@ msgstr "Dokuméntasi"
 #: qrc/main.qml:140
 msgctxt "main|"
 msgid "Get Software"
-msgstr ""
+msgstr "Kéngingkeun Parangkat Lunak"
 
 #: qrc/main.qml:143
 msgctxt "main|"
@@ -77,47 +77,47 @@ msgstr "Pitulung MATE / Rojongan MATE"
 #: qrc/main.qml:150
 msgctxt "main|"
 msgid "Enlightenment Help"
-msgstr ""
+msgstr "Pitulung Enlightenment"
 
 #: qrc/main.qml:151
 msgctxt "main|"
 msgid "About Budgie"
-msgstr ""
+msgstr "Ngeunaan Budgie"
 
 #: qrc/main.qml:152
 msgctxt "main|"
 msgid "About Lumina"
-msgstr ""
+msgstr "Ngeunaan Lumina"
 
 #: qrc/main.qml:153
 msgctxt "main|"
 msgid "LXDE Help"
-msgstr ""
+msgstr "Pitulung LXDE"
 
 #: qrc/main.qml:154
 msgctxt "main|"
 msgid "LXQt Help"
-msgstr ""
+msgstr "Pitulung LXQt"
 
 #: qrc/main.qml:155
 msgctxt "main|"
 msgid "About Cinnamon"
-msgstr ""
+msgstr "Ngeunaan Cinnamon"
 
 #: qrc/main.qml:156
 msgctxt "main|"
 msgid "Deepin Help"
-msgstr ""
+msgstr "Pitulung Deepin"
 
 #: qrc/main.qml:159 qrc/main.qml:235
 msgctxt "main|"
 msgid "Contribute"
-msgstr ""
+msgstr "Ilon / Milu Nyumbang"
 
 #: qrc/main.qml:160
 msgctxt "main|"
 msgid "Build openSUSE"
-msgstr ""
+msgstr "Ngawangun openSUSE"
 
 #: qrc/main.qml:161
 msgctxt "main|"
@@ -131,31 +131,34 @@ msgid ""
 "at home in your new voyage. Take your time to familiarize yourself with all "
 "the buttons and let us know how you like the experience on our"
 msgstr ""
+"Upami ieu munggaran anjeun nganggo openSUSE, sim kuring hoyong anjeun "
+"ngarasa betah dina lalampahan anyar ieu. Mangga lalaunan pikeun wanoh kana "
+"sakabéh tombol sareng wartoskeun ka sim kuring kumaha pangalamanana"
 
 #: qrc/main.qml:164
 msgctxt "main|"
 msgid "social media"
-msgstr ""
+msgstr "média sosial"
 
 #: qrc/main.qml:167
 msgctxt "main|"
 msgid "Show on next startup"
-msgstr ""
+msgstr "Tampilkeun dina ngamimitian salajengna"
 
 #: qrc/main.qml:168 qrc/main.qml:175
 msgctxt "main|"
 msgid "Customise"
-msgstr ""
+msgstr "Saluyukeun"
 
 #: qrc/main.qml:169 qrc/main.qml:228 qrc/main.qml:303 qrc/main.qml:341
 msgctxt "main|"
 msgid "Close"
-msgstr ""
+msgstr "Tutup"
 
 #: qrc/main.qml:176
 msgctxt "main|"
 msgid "Desktop Layouts"
-msgstr ""
+msgstr "Tata Letak Desktop"
 
 #: qrc/main.qml:177
 msgctxt "main|"
@@ -164,71 +167,75 @@ msgid ""
 "ability to choose a desktop layout that fits your workflow. You can choose "
 "one of these as a starting point and customise it further later."
 msgstr ""
+"openSUSE Xfce nyayagakeun rupa-rupa pilihan kustomisasi, kalebet kamampuhan "
+"pikeun milih tata letak desktop anu luyu sareng alur gawé anjeun. Anjeun "
+"tiasa milih salah sahiji tina ieu salaku titik awal teras nyaluyukeunana "
+"deui engké."
 
 #: qrc/main.qml:179
 msgctxt "main|"
 msgid "Cupertino"
-msgstr ""
+msgstr "Cupertino"
 
 #: qrc/main.qml:180
 msgctxt "main|"
 msgid "El Ratón"
-msgstr ""
+msgstr "El Ratón"
 
 #: qrc/main.qml:181
 msgctxt "main|"
 msgid "Unitatis"
-msgstr ""
+msgstr "Unitatis"
 
 #: qrc/main.qml:182
 msgctxt "main|"
 msgid "Redmond"
-msgstr ""
+msgstr "Redmond"
 
 #: qrc/main.qml:184
 msgctxt "main|"
 msgid "Themes"
-msgstr ""
+msgstr "Téma"
 
 #: qrc/main.qml:185
 msgctxt "main|"
 msgid "Click the images to apply application themes."
-msgstr ""
+msgstr "Klik gambar-gambar pikeun nerapkeun téma aplikasi."
 
 #: qrc/main.qml:187
 msgctxt "main|"
 msgid "Greybird Geeko Light"
-msgstr ""
+msgstr "Greybird Geeko Caang"
 
 #: qrc/main.qml:188
 msgctxt "main|"
 msgid "Greybird Geeko Dark"
-msgstr ""
+msgstr "Greybird Geeko Poék"
 
 #: qrc/main.qml:189
 msgctxt "main|"
 msgid "Adwaita Light"
-msgstr ""
+msgstr "Adwaita Caang"
 
 #: qrc/main.qml:190
 msgctxt "main|"
 msgid "Adwaita Dark"
-msgstr ""
+msgstr "Adwaita Poék"
 
 #: qrc/main.qml:197
 msgctxt "main|"
 msgid "Social Media"
-msgstr ""
+msgstr "Média Sosial"
 
 #: qrc/main.qml:198 qrc/main.qml:236 qrc/main.qml:311
 msgctxt "main|"
 msgid "Home"
-msgstr ""
+msgstr "Imah"
 
 #: qrc/main.qml:201
 msgctxt "main|"
 msgid "Social Media: How to reach us!"
-msgstr ""
+msgstr "Média Sosial: Kumaha carana ngahubungi kami!"
 
 #: qrc/main.qml:204
 msgctxt "main|"
@@ -236,76 +243,79 @@ msgid ""
 "Most commonly used social medias are already listed in the footer, but here "
 "are some more you might find useful, alphabetically:"
 msgstr ""
+"Média sosial anu paling umum dipaké parantos didaptarkeun dina footer, tapi "
+"ieu aya sababaraha deui anu meureun mangpaat pikeun anjeun, dumasar urutan "
+"abjad:"
 
 #: qrc/main.qml:207
 msgctxt "main|"
 msgid "Discord"
-msgstr ""
+msgstr "Discord"
 
 #: qrc/main.qml:208
 msgctxt "main|"
 msgid "Facebook"
-msgstr ""
+msgstr "Facebook"
 
 #: qrc/main.qml:209
 msgctxt "main|"
 msgid "Forums"
-msgstr ""
+msgstr "Forum"
 
 #: qrc/main.qml:210
 msgctxt "main|"
 msgid "IRC"
-msgstr ""
+msgstr "IRC"
 
 #: qrc/main.qml:211
 msgctxt "main|"
 msgid "Telegram"
-msgstr ""
+msgstr "Telegram"
 
 #: qrc/main.qml:214
 msgctxt "main|"
 msgid "Facebook Group"
-msgstr ""
+msgstr "Grup Facebook"
 
 #: qrc/main.qml:215
 msgctxt "main|"
 msgid "openSUSE Forums"
-msgstr ""
+msgstr "Forum openSUSE"
 
 #: qrc/main.qml:218
 msgctxt "main|"
 msgid "Tech Support"
-msgstr ""
+msgstr "Rojongan Téknis"
 
 #: qrc/main.qml:219
 msgctxt "main|"
 msgid "Project"
-msgstr ""
+msgstr "Proyék"
 
 #: qrc/main.qml:220
 msgctxt "main|"
 msgid "Factory"
-msgstr ""
+msgstr "Pabrik"
 
 #: qrc/main.qml:221
 msgctxt "main|"
 msgid "Chat"
-msgstr ""
+msgstr "Obrolan"
 
 #: qrc/main.qml:224
 msgctxt "main|"
 msgid "openSUSE Group"
-msgstr ""
+msgstr "Grup openSUSE"
 
 #: qrc/main.qml:225
 msgctxt "main|"
 msgid "openSUSE News"
-msgstr ""
+msgstr "Warta openSUSE"
 
 #: qrc/main.qml:239
 msgctxt "main|"
 msgid "Contribute. Participate in openSUSE"
-msgstr ""
+msgstr "Kontribusi. Milu aub dina openSUSE"
 
 #: qrc/main.qml:242
 msgctxt "main|"
@@ -317,6 +327,13 @@ msgid ""
 "the documentation, send your wish list for new packages and features, create "
 "and submit patches, or find other creative ways to contribute."
 msgstr ""
+"Naha anjeun téh pamekar Linux anu geus mumpuni atanapi pamaké ahir anu "
+"kakara mimiti wanoh kana Linux, aya réa cara pikeun anjeun milu aub dina "
+"proyék openSUSE. Milu gabung ka forum pikeun ménta bantuan atanapi mantuan "
+"batur ngeunaan openSUSE, manggihan sarta ngalaporkeun bug, nyokot alih "
+"masalah tina prosés rilis, mariksa dokuméntasi, ngirim daptar kahayang "
+"pikeun pakét sarta fitur anyar, nyieun sarta ngirim patch, atanapi manggihan "
+"cara kréatif séjénna pikeun nyumbang."
 
 #: qrc/main.qml:245
 msgctxt "main|"
@@ -324,11 +341,13 @@ msgid ""
 "Whatever you do, take a few minutes to discuss openSUSE with other users and "
 "become an"
 msgstr ""
+"Naon waé anu dipigawé, cokot sababaraha menit pikeun ngobrolkeun openSUSE "
+"jeung pamaké séjén sarta jadi hiji"
 
 #: qrc/main.qml:247
 msgctxt "main|"
 msgid "active member"
-msgstr ""
+msgstr "anggota anu aktif"
 
 #: qrc/main.qml:249
 msgctxt "main|"
@@ -337,21 +356,25 @@ msgid ""
 "all the fun. You might wish to create a user page and share some useful "
 "information or interests about you with others."
 msgstr ""
+"tina komunitas openSUSE. Pikeun sabagéan ageung kagiatan mah diperlukeun "
+"asup log pikeun ngarasakeun sagala kasenanganana. Anjeun meureun hayang "
+"nyieun kaca pamaké sarta ngabagi sababaraha inpormasi anu mangpaat atanapi "
+"minat ngeunaan diri anjeun ka batur."
 
 #: qrc/main.qml:252
 msgctxt "main|"
 msgid "Be part of the openSUSE Community"
-msgstr ""
+msgstr "Jadi bagian tina Komunitas openSUSE"
 
 #: qrc/main.qml:254
 msgctxt "main|"
 msgid "See where other"
-msgstr ""
+msgstr "Tempo di mana séjén"
 
 #: qrc/main.qml:256
 msgctxt "main|"
 msgid "openSUSE community"
-msgstr ""
+msgstr "komunitas openSUSE"
 
 #: qrc/main.qml:258
 msgctxt "main|"
@@ -360,36 +383,41 @@ msgid ""
 "local openSUSE user groups, celebrate releases, learn about the governance "
 "structure and more. Follow"
 msgstr ""
+"anggotana sumebar di sakuliah dunya, wanohkeun sababaraha Jalma openSUSE, "
+"panggihan grup pamaké openSUSE lokal, rayakeun rilis, pelajari ngeunaan "
+"struktur pamaréntahan sarta lianna. Tuturkeun"
 
 #: qrc/main.qml:260
 msgctxt "main|"
 msgid "openSUSE news"
-msgstr ""
+msgstr "warta openSUSE"
 
 #: qrc/main.qml:262
 msgctxt "main|"
 msgid "on our news site and see what our developers are up to on"
 msgstr ""
+"dina situs warta urang sarta tempo naon waé anu keur digawékeun ku para "
+"pamekar urang"
 
 #: qrc/main.qml:264
 msgctxt "main|"
 msgid "Planet openSUSE"
-msgstr ""
+msgstr "Planét openSUSE"
 
 #: qrc/main.qml:267
 msgctxt "main|"
 msgid "Help us to release the next version of openSUSE"
-msgstr ""
+msgstr "Bantu kami ngarilis vérsi openSUSE salajengna"
 
 #: qrc/main.qml:269
 msgctxt "main|"
 msgid "For every release there is a"
-msgstr ""
+msgstr "Pikeun unggal rilis mah aya"
 
 #: qrc/main.qml:271
 msgctxt "main|"
 msgid "set of tasks"
-msgstr ""
+msgstr "rangkai tugas"
 
 #: qrc/main.qml:273
 msgctxt "main|"
@@ -398,11 +426,14 @@ msgid ""
 "beginners. Look through the issues and tell someone from openSUSE if you "
 "found an adequate task."
 msgstr ""
+"sayangna. Sawaréh pajeujeut, sawaréh gampang dihontal, sanajan pikeun nu "
+"anyar diajar. Pariksa masalah-masalahna sarta béjakeun ka batur ti openSUSE "
+"mun anjeun manggih tugas anu luyu."
 
 #: qrc/main.qml:276
 msgctxt "main|"
 msgid "Discuss openSUSE and help other users"
-msgstr ""
+msgstr "Diskusikeun openSUSE sarta bantuan pamaké séjén"
 
 #: qrc/main.qml:278
 msgctxt "main|"
@@ -411,31 +442,34 @@ msgid ""
 "in openSUSE and help out other openSUSE users. We have mailing lists, IRC "
 "channels and forums. Please have a look at the"
 msgstr ""
+"Aya sababaraha komunitas anu aktip di mana anjeun bisa ngadiskusikeun naon "
+"waé anu keur lumangsung di openSUSE sarta mantuan pamaké openSUSE séjénna. "
+"Kami boga milis, saluran IRC, sarta forum. Mangga parios kana"
 
 #: qrc/main.qml:280
 msgctxt "main|"
 msgid "communication channels"
-msgstr ""
+msgstr "saluran komunikasi"
 
 #: qrc/main.qml:282
 msgctxt "main|"
 msgid "for an overview."
-msgstr ""
+msgstr "pikeun ringkesanana."
 
 #: qrc/main.qml:285
 msgctxt "main|"
 msgid "Suggest New Features or Software"
-msgstr ""
+msgstr "Sarankeun Fitur atanapi Parangkat Lunak Anyar"
 
 #: qrc/main.qml:287
 msgctxt "main|"
 msgid "Visit"
-msgstr ""
+msgstr "Kunjungi"
 
 #: qrc/main.qml:289
 msgctxt "main|"
 msgid "Bugzilla"
-msgstr ""
+msgstr "Bugzilla"
 
 #: qrc/main.qml:291
 msgctxt "main|"
@@ -446,11 +480,17 @@ msgid ""
 "generation (version) and help to make openSUSE an even better Linux "
 "distribution."
 msgstr ""
+"Sistem Manajemén Fitur sarta Kabutuhan kami. Di dieu anjeun tiasa "
+"meunangkeun ringkesan anu katurutan ngeunaan hal-hal anu lumangsung dina "
+"produk anu badé sumping, nuturkeun sarta ilubiung dina sawala ku cara "
+"nambihan koméntar atanapi ngagarap fitur pikeun générasi (vérsi) produk "
+"salajengna sarta ngabantosan ngajantenkeun openSUSE janten distribusi Linux "
+"anu langkung saé deui."
 
 #: qrc/main.qml:294
 msgctxt "main|"
 msgid "Spread the word"
-msgstr ""
+msgstr "Sebarkeun béjana"
 
 #: qrc/main.qml:296
 msgctxt "main|"
@@ -459,11 +499,14 @@ msgid ""
 "too! openSUSE offers a great Linux distribution and many other technologies "
 "like our"
 msgstr ""
+"Pastikeun pikeun nyebarkeun béja ngeunaan openSUSE sarta mantuan batur "
+"sangkan kauntunganana ogé karasa! openSUSE nyayagikeun distribusi Linux anu "
+"hébat sarta loba téknologi séjénna"
 
 #: qrc/main.qml:298
 msgctxt "main|"
 msgid "Help by Donating"
-msgstr ""
+msgstr "Ngabantu ku Sumbangan"
 
 #: qrc/main.qml:300
 msgctxt "main|"
@@ -472,16 +515,19 @@ msgid ""
 "done and have fun. Blog about openSUSE, tell your friends and family and "
 "help them install it!"
 msgstr ""
+"anu bisa mantuan pamaké di imah ogé admin sistem sarta pamekar sangkan "
+"gawéna réngsé bari senang. Tulis blog ngeunaan openSUSE, béjakeun ka "
+"babaturan sarta kulawarga anjeun, sarta bantuan aranjeunna masangna!"
 
 #: qrc/main.qml:310
 msgctxt "main|"
 msgid "Read Me"
-msgstr ""
+msgstr "Baca Kuring"
 
 #: qrc/main.qml:314
 msgctxt "main|"
 msgid "Extra Software"
-msgstr ""
+msgstr "Parangkat Lunak Tambahan"
 
 #: qrc/main.qml:316
 msgctxt "main|"
@@ -489,6 +535,8 @@ msgid ""
 "There are certain proprietary drivers (such as Nvidia) and packages (such as "
 "Google Chrome) that openSUSE cannot include by default."
 msgstr ""
+"Aya sawatara driver hak milik (sapertos Nvidia) sarta pakét (sapertos Google "
+"Chrome) anu teu tiasa disayagikeun sacara standar ku openSUSE."
 
 #: qrc/main.qml:318
 msgctxt "main|"
@@ -496,11 +544,13 @@ msgid ""
 "If you have an Nvidia device and wish to use the proprietary drivers, read "
 "this"
 msgstr ""
+"Upami anjeun gaduh parangkat Nvidia sarta hoyong nganggo driver hak milik, "
+"mangga baca ieu"
 
 #: qrc/main.qml:320
 msgctxt "main|"
 msgid "wiki article"
-msgstr ""
+msgstr "artikel wiki"
 
 #: qrc/main.qml:323
 msgctxt "main|"
@@ -509,11 +559,15 @@ msgid ""
 "provides a repository that will be added to your system when you install "
 "Google Chrome. This will allow it to be updated alongside your system."
 msgstr ""
+"Pikeun masang Google Chrome, kantun unduh langsung ti Google. Google "
+"nyayagikeun repositori anu bakal ditambahkeun kana sistem anjeun nalika "
+"masang Google Chrome. Hal ieu ngamungkinkeun pikeun diropéa bareng jeung "
+"sistem anjeun."
 
 #: qrc/main.qml:324
 msgctxt "main|"
 msgid "Google offers Google Chrome's RPM on its website."
-msgstr ""
+msgstr "Google nyayagikeun RPM Google Chrome dina ramatlokana."
 
 #: qrc/main.qml:327
 msgctxt "main|"
@@ -522,21 +576,24 @@ msgid ""
 "licensing issues. However, there are repositories available that you can "
 "read about"
 msgstr ""
+"Sababaraha kodék pikeun muterkeun média teu tiasa dilebetkeun kana openSUSE "
+"kusabab masalah lisénsi. Nanging, aya repositori anu sayogi anu tiasa anjeun "
+"baca ngeunaanana"
 
 #: qrc/main.qml:329
 msgctxt "main|"
 msgid "here"
-msgstr ""
+msgstr "di dieu"
 
 #: qrc/main.qml:332
 msgctxt "main|"
 msgid "Community Repositories"
-msgstr ""
+msgstr "Repositori Komunitas"
 
 #: qrc/main.qml:335
 msgctxt "main|"
 msgid "On"
-msgstr ""
+msgstr "Dina"
 
 #: qrc/main.qml:338
 msgctxt "main|"
