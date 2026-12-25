@@ -8,113 +8,116 @@ msgstr ""
 "X-Language: en_US\n"
 "X-Qt-Contexts: true\n"
 "Language: lv\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/opensuse-welcome/"
+"master/lv/>\n"
+"PO-Revision-Date: 2026-12-25 18:48+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: qrc/main.qml:55
 msgctxt "main|"
 msgid "Welcome"
-msgstr ""
+msgstr "Laipni lūdzam!"
 
 #: qrc/main.qml:131
 msgctxt "main|"
 msgid "Ahoy, this is openSUSE"
-msgstr ""
+msgstr "Ahoi, šī ir openSUSE"
 
 #: qrc/main.qml:134
 msgctxt "main|"
 msgid "Basics"
-msgstr ""
+msgstr "Pamati"
 
 #: qrc/main.qml:135
 msgctxt "main|"
 msgid "Support"
-msgstr ""
+msgstr "Atbalsts"
 
 #: qrc/main.qml:138
 msgctxt "main|"
 msgid "Read me"
-msgstr ""
+msgstr "Izlasi mani"
 
 #: qrc/main.qml:139
 msgctxt "main|"
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentācija"
 
 #: qrc/main.qml:140
 msgctxt "main|"
 msgid "Get Software"
-msgstr ""
+msgstr "Iegūt programmatūru"
 
 #: qrc/main.qml:143
 msgctxt "main|"
 msgid "Install openSUSE"
-msgstr ""
+msgstr "Instalēt openSUSE"
 
 #: qrc/main.qml:146
 msgctxt "main|"
 msgid "GNOME Help"
-msgstr ""
+msgstr "GNOME palīdzība"
 
 #: qrc/main.qml:147
 msgctxt "main|"
 msgid "Plasma Help"
-msgstr ""
+msgstr "Plasma palīdzība"
 
 #: qrc/main.qml:148
 msgctxt "main|"
 msgid "Xfce Help"
-msgstr ""
+msgstr "Xfce palīdzība"
 
 #: qrc/main.qml:149
 msgctxt "main|"
 msgid "MATE Help"
-msgstr ""
+msgstr "MATE palīdzība"
 
 #: qrc/main.qml:150
 msgctxt "main|"
 msgid "Enlightenment Help"
-msgstr ""
+msgstr "Enlightenment palīdzība"
 
 #: qrc/main.qml:151
 msgctxt "main|"
 msgid "About Budgie"
-msgstr ""
+msgstr "Par Budgie"
 
 #: qrc/main.qml:152
 msgctxt "main|"
 msgid "About Lumina"
-msgstr ""
+msgstr "Par Lumina"
 
 #: qrc/main.qml:153
 msgctxt "main|"
 msgid "LXDE Help"
-msgstr ""
+msgstr "LXDE palīdzība"
 
 #: qrc/main.qml:154
 msgctxt "main|"
 msgid "LXQt Help"
-msgstr ""
+msgstr "LXQt palīdzība"
 
 #: qrc/main.qml:155
 msgctxt "main|"
 msgid "About Cinnamon"
-msgstr ""
+msgstr "Par Cinnamon"
 
 #: qrc/main.qml:156
 msgctxt "main|"
 msgid "Deepin Help"
-msgstr ""
+msgstr "Deepin palīdzība"
 
 #: qrc/main.qml:159 qrc/main.qml:235
 msgctxt "main|"
 msgid "Contribute"
-msgstr ""
+msgstr "Piedalīties"
 
 #: qrc/main.qml:160
 msgctxt "main|"
 msgid "Build openSUSE"
-msgstr ""
+msgstr "Būvēt openSUSE"
 
 #: qrc/main.qml:161
 msgctxt "main|"
@@ -128,31 +131,34 @@ msgid ""
 "at home in your new voyage. Take your time to familiarize yourself with all "
 "the buttons and let us know how you like the experience on our"
 msgstr ""
+"Ja lietojat openSUSE pirmo reizi, vēlamies, lai šajā jaunajā ceļojumā jūs "
+"justos kā mājās. Nesteidzoties iepazīstiet visas pogas un pastāstiet mums, "
+"kā jums patīk, mūsu"
 
 #: qrc/main.qml:164
 msgctxt "main|"
 msgid "social media"
-msgstr ""
+msgstr "sociālajos tīklos"
 
 #: qrc/main.qml:167
 msgctxt "main|"
 msgid "Show on next startup"
-msgstr ""
+msgstr "Rādīt nākamajā startēšanas reizē"
 
 #: qrc/main.qml:168 qrc/main.qml:175
 msgctxt "main|"
 msgid "Customise"
-msgstr ""
+msgstr "Pielāgot"
 
 #: qrc/main.qml:169 qrc/main.qml:228 qrc/main.qml:303 qrc/main.qml:341
 msgctxt "main|"
 msgid "Close"
-msgstr ""
+msgstr "Aizvērt"
 
 #: qrc/main.qml:176
 msgctxt "main|"
 msgid "Desktop Layouts"
-msgstr ""
+msgstr "Darbvirsmas izkārtojumi"
 
 #: qrc/main.qml:177
 msgctxt "main|"
@@ -161,71 +167,74 @@ msgid ""
 "ability to choose a desktop layout that fits your workflow. You can choose "
 "one of these as a starting point and customise it further later."
 msgstr ""
+"openSUSE Xfce piedāvā daudzas pielāgošanas iespējas, tostarp iespēju "
+"izvēlēties darbvirsmas izkārtojumu, kas atbilst jūsu darba stilam. Vienu no "
+"šiem varat izvēlēties kā sākumpunktu un vēlāk pielāgot sīkāk."
 
 #: qrc/main.qml:179
 msgctxt "main|"
 msgid "Cupertino"
-msgstr ""
+msgstr "Cupertino"
 
 #: qrc/main.qml:180
 msgctxt "main|"
 msgid "El Ratón"
-msgstr ""
+msgstr "El Ratón"
 
 #: qrc/main.qml:181
 msgctxt "main|"
 msgid "Unitatis"
-msgstr ""
+msgstr "Unitatis"
 
 #: qrc/main.qml:182
 msgctxt "main|"
 msgid "Redmond"
-msgstr ""
+msgstr "Redmond"
 
 #: qrc/main.qml:184
 msgctxt "main|"
 msgid "Themes"
-msgstr ""
+msgstr "Motīvi"
 
 #: qrc/main.qml:185
 msgctxt "main|"
 msgid "Click the images to apply application themes."
-msgstr ""
+msgstr "Lai lietotu lietotņu motīvu, noklikšķiniet uz attēla."
 
 #: qrc/main.qml:187
 msgctxt "main|"
 msgid "Greybird Geeko Light"
-msgstr ""
+msgstr "Greybird Geeko gaišais"
 
 #: qrc/main.qml:188
 msgctxt "main|"
 msgid "Greybird Geeko Dark"
-msgstr ""
+msgstr "Greybird Geeko tumšais"
 
 #: qrc/main.qml:189
 msgctxt "main|"
 msgid "Adwaita Light"
-msgstr ""
+msgstr "Adwaita gaišais"
 
 #: qrc/main.qml:190
 msgctxt "main|"
 msgid "Adwaita Dark"
-msgstr ""
+msgstr "Adwaita tumšais"
 
 #: qrc/main.qml:197
 msgctxt "main|"
 msgid "Social Media"
-msgstr ""
+msgstr "Sociālie tīkli"
 
 #: qrc/main.qml:198 qrc/main.qml:236 qrc/main.qml:311
 msgctxt "main|"
 msgid "Home"
-msgstr ""
+msgstr "Sākums"
 
 #: qrc/main.qml:201
 msgctxt "main|"
 msgid "Social Media: How to reach us!"
-msgstr ""
+msgstr "Sociālie tīkli: kā ar mums sazināties!"
 
 #: qrc/main.qml:204
 msgctxt "main|"
@@ -233,76 +242,78 @@ msgid ""
 "Most commonly used social medias are already listed in the footer, but here "
 "are some more you might find useful, alphabetically:"
 msgstr ""
+"Visbiežāk lietotie sociālie tīkli jau ir norādīti kājenē, bet šeit "
+"alfabētiskā secībā ir vēl daži, kas jums varētu noderēt:"
 
 #: qrc/main.qml:207
 msgctxt "main|"
 msgid "Discord"
-msgstr ""
+msgstr "Discord"
 
 #: qrc/main.qml:208
 msgctxt "main|"
 msgid "Facebook"
-msgstr ""
+msgstr "Facebook"
 
 #: qrc/main.qml:209
 msgctxt "main|"
 msgid "Forums"
-msgstr ""
+msgstr "Forumi"
 
 #: qrc/main.qml:210
 msgctxt "main|"
 msgid "IRC"
-msgstr ""
+msgstr "IRC"
 
 #: qrc/main.qml:211
 msgctxt "main|"
 msgid "Telegram"
-msgstr ""
+msgstr "Telegram"
 
 #: qrc/main.qml:214
 msgctxt "main|"
 msgid "Facebook Group"
-msgstr ""
+msgstr "Facebook grupa"
 
 #: qrc/main.qml:215
 msgctxt "main|"
 msgid "openSUSE Forums"
-msgstr ""
+msgstr "openSUSE forumi"
 
 #: qrc/main.qml:218
 msgctxt "main|"
 msgid "Tech Support"
-msgstr ""
+msgstr "Tehniskais atbalsts"
 
 #: qrc/main.qml:219
 msgctxt "main|"
 msgid "Project"
-msgstr ""
+msgstr "Projekts"
 
 #: qrc/main.qml:220
 msgctxt "main|"
 msgid "Factory"
-msgstr ""
+msgstr "Factory"
 
 #: qrc/main.qml:221
 msgctxt "main|"
 msgid "Chat"
-msgstr ""
+msgstr "Tērzēšana"
 
 #: qrc/main.qml:224
 msgctxt "main|"
 msgid "openSUSE Group"
-msgstr ""
+msgstr "openSUSE grupa"
 
 #: qrc/main.qml:225
 msgctxt "main|"
 msgid "openSUSE News"
-msgstr ""
+msgstr "openSUSE ziņas"
 
 #: qrc/main.qml:239
 msgctxt "main|"
 msgid "Contribute. Participate in openSUSE"
-msgstr ""
+msgstr "Piedalieties openSUSE veidošanā"
 
 #: qrc/main.qml:242
 msgctxt "main|"
@@ -314,6 +325,13 @@ msgid ""
 "the documentation, send your wish list for new packages and features, create "
 "and submit patches, or find other creative ways to contribute."
 msgstr ""
+"Neatkarīgi no tā, vai esat pieredzējis Linux izstrādātājs vai lietotājs, kas "
+"Linux tikai sāk iepazīt, openSUSE projektā varat piedalīties daudzos veidos. "
+"Pievienojieties forumam, lai saņemtu vai sniegtu palīdzību ar openSUSE, "
+"meklējiet kļūdas un ziņojiet par tām, uzņemieties kādu laidiena procesa "
+"uzdevumu, pārskatiet dokumentāciju, atsūtiet savu jauno pakotņu un iespēju "
+"vēlmju sarakstu, veidojiet un iesniedziet ielāpus vai atrodiet citus radošus "
+"veidus, kā palīdzēt."
 
 #: qrc/main.qml:245
 msgctxt "main|"
@@ -321,11 +339,13 @@ msgid ""
 "Whatever you do, take a few minutes to discuss openSUSE with other users and "
 "become an"
 msgstr ""
+"Lai ko jūs darītu, veltiet dažas minūtes sarunai par openSUSE ar citiem "
+"lietotājiem un kļūstiet par"
 
 #: qrc/main.qml:247
 msgctxt "main|"
 msgid "active member"
-msgstr ""
+msgstr "aktīvu dalībnieku"
 
 #: qrc/main.qml:249
 msgctxt "main|"
@@ -334,21 +354,24 @@ msgid ""
 "all the fun. You might wish to create a user page and share some useful "
 "information or interests about you with others."
 msgstr ""
+"openSUSE kopienā. Lai varētu izbaudīt visu, lielākajai daļai darbību "
+"nepieciešams konts. Varat izveidot lietotāja lapu un tajā padalīties ar "
+"noderīgu informāciju par sevi vai savām interesēm."
 
 #: qrc/main.qml:252
 msgctxt "main|"
 msgid "Be part of the openSUSE Community"
-msgstr ""
+msgstr "Kļūstiet par daļu no openSUSE kopienas"
 
 #: qrc/main.qml:254
 msgctxt "main|"
 msgid "See where other"
-msgstr ""
+msgstr "Apskatiet, kur pasaulē atrodas citi"
 
 #: qrc/main.qml:256
 msgctxt "main|"
 msgid "openSUSE community"
-msgstr ""
+msgstr "openSUSE kopienas"
 
 #: qrc/main.qml:258
 msgctxt "main|"
@@ -357,36 +380,39 @@ msgid ""
 "local openSUSE user groups, celebrate releases, learn about the governance "
 "structure and more. Follow"
 msgstr ""
+"dalībnieki, iepazīstiet openSUSE cilvēkus, atrodiet vietējās openSUSE "
+"lietotāju grupas, sviniet laidienus, uzziniet par pārvaldības struktūru un "
+"vēl daudz ko citu. Sekojiet"
 
 #: qrc/main.qml:260
 msgctxt "main|"
 msgid "openSUSE news"
-msgstr ""
+msgstr "openSUSE ziņām"
 
 #: qrc/main.qml:262
 msgctxt "main|"
 msgid "on our news site and see what our developers are up to on"
-msgstr ""
+msgstr "mūsu ziņu vietnē un skatiet, ko dara mūsu izstrādātāji, vietnē"
 
 #: qrc/main.qml:264
 msgctxt "main|"
 msgid "Planet openSUSE"
-msgstr ""
+msgstr "Planet openSUSE"
 
 #: qrc/main.qml:267
 msgctxt "main|"
 msgid "Help us to release the next version of openSUSE"
-msgstr ""
+msgstr "Palīdziet mums izlaist nākamo openSUSE versiju"
 
 #: qrc/main.qml:269
 msgctxt "main|"
 msgid "For every release there is a"
-msgstr ""
+msgstr "Katram laidienam ir pieejams"
 
 #: qrc/main.qml:271
 msgctxt "main|"
 msgid "set of tasks"
-msgstr ""
+msgstr "uzdevumu kopums"
 
 #: qrc/main.qml:273
 msgctxt "main|"
@@ -395,11 +421,13 @@ msgid ""
 "beginners. Look through the issues and tell someone from openSUSE if you "
 "found an adequate task."
 msgstr ""
+". Daži ir sarežģīti, daži ir viegli paveicami pat iesācējiem. Izskatiet "
+"uzdevumus un, ja atrodat sev piemērotu, pastāstiet to kādam no openSUSE."
 
 #: qrc/main.qml:276
 msgctxt "main|"
 msgid "Discuss openSUSE and help other users"
-msgstr ""
+msgstr "Runājiet par openSUSE un palīdziet citiem lietotājiem"
 
 #: qrc/main.qml:278
 msgctxt "main|"
@@ -408,31 +436,34 @@ msgid ""
 "in openSUSE and help out other openSUSE users. We have mailing lists, IRC "
 "channels and forums. Please have a look at the"
 msgstr ""
+"Ir vairākas aktīvas kopienas, kurās varat runāt par openSUSE jaunumiem un "
+"palīdzēt citiem openSUSE lietotājiem. Mums ir vēstkopas, IRC kanāli un "
+"forumi. Pārskatam apmeklējiet lapu"
 
 #: qrc/main.qml:280
 msgctxt "main|"
 msgid "communication channels"
-msgstr ""
+msgstr "saziņas kanāli"
 
 #: qrc/main.qml:282
 msgctxt "main|"
 msgid "for an overview."
-msgstr ""
+msgstr "."
 
 #: qrc/main.qml:285
 msgctxt "main|"
 msgid "Suggest New Features or Software"
-msgstr ""
+msgstr "Iesakiet jaunas iespējas vai programmatūru"
 
 #: qrc/main.qml:287
 msgctxt "main|"
 msgid "Visit"
-msgstr ""
+msgstr "Apmeklējiet"
 
 #: qrc/main.qml:289
 msgctxt "main|"
 msgid "Bugzilla"
-msgstr ""
+msgstr "Bugzilla"
 
 #: qrc/main.qml:291
 msgctxt "main|"
@@ -443,11 +474,16 @@ msgid ""
 "generation (version) and help to make openSUSE an even better Linux "
 "distribution."
 msgstr ""
+"— mūsu iespēju un prasību pārvaldības sistēmu. Tajā pieejams sakārtots "
+"pārskats par to, kas notiek ar gaidāmajiem produktiem; varat sekot "
+"diskusijai un piedalīties tajā, pievienojot komentārus, vai strādāt pie "
+"nākamās produktu paaudzes (versijas) iespējām un palīdzēt padarīt openSUSE "
+"par vēl labāku Linux distributīvu."
 
 #: qrc/main.qml:294
 msgctxt "main|"
 msgid "Spread the word"
-msgstr ""
+msgstr "Pastāstiet citiem"
 
 #: qrc/main.qml:296
 msgctxt "main|"
@@ -456,11 +492,14 @@ msgid ""
 "too! openSUSE offers a great Linux distribution and many other technologies "
 "like our"
 msgstr ""
+"Pastāstiet par openSUSE citiem un palīdziet arī viņiem gūt no tā labumu! "
+"openSUSE piedāvā lielisku Linux distributīvu un daudzas citas tehnoloģijas, "
+"piemēram, mūsu"
 
 #: qrc/main.qml:298
 msgctxt "main|"
 msgid "Help by Donating"
-msgstr ""
+msgstr "Palīdzēt ar ziedojumu"
 
 #: qrc/main.qml:300
 msgctxt "main|"
@@ -469,16 +508,19 @@ msgid ""
 "done and have fun. Blog about openSUSE, tell your friends and family and "
 "help them install it!"
 msgstr ""
+", kas var palīdzēt gan mājas lietotājiem, gan sistēmu administratoriem un "
+"izstrādātājiem paveikt darbu un gūt prieku. Rakstiet par openSUSE emuārā, "
+"pastāstiet draugiem un ģimenei un palīdziet viņiem to instalēt!"
 
 #: qrc/main.qml:310
 msgctxt "main|"
 msgid "Read Me"
-msgstr ""
+msgstr "Izlasi mani"
 
 #: qrc/main.qml:314
 msgctxt "main|"
 msgid "Extra Software"
-msgstr ""
+msgstr "Papildu programmatūra"
 
 #: qrc/main.qml:316
 msgctxt "main|"
@@ -486,6 +528,8 @@ msgid ""
 "There are certain proprietary drivers (such as Nvidia) and packages (such as "
 "Google Chrome) that openSUSE cannot include by default."
 msgstr ""
+"Ir daži īpašnieka draiveri (piemēram, Nvidia) un pakotnes (piemēram, Google "
+"Chrome), ko openSUSE nevar iekļaut pēc noklusējuma."
 
 #: qrc/main.qml:318
 msgctxt "main|"
@@ -493,11 +537,12 @@ msgid ""
 "If you have an Nvidia device and wish to use the proprietary drivers, read "
 "this"
 msgstr ""
+"Ja jums ir Nvidia ierīce un vēlaties lietot īpašnieka draiverus, izlasiet šo"
 
 #: qrc/main.qml:320
 msgctxt "main|"
 msgid "wiki article"
-msgstr ""
+msgstr "viki rakstu"
 
 #: qrc/main.qml:323
 msgctxt "main|"
@@ -506,11 +551,14 @@ msgid ""
 "provides a repository that will be added to your system when you install "
 "Google Chrome. This will allow it to be updated alongside your system."
 msgstr ""
+"Lai instalētu Google Chrome, lejupielādējiet to tieši no Google. Instalējot "
+"Google Chrome, sistēmai tiks pievienots Google repozitorijs. Tas ļaus "
+"pārlūku atjaunināt kopā ar sistēmu."
 
 #: qrc/main.qml:324
 msgctxt "main|"
 msgid "Google offers Google Chrome's RPM on its website."
-msgstr ""
+msgstr "Google Chrome RPM pakotne ir pieejama Google vietnē."
 
 #: qrc/main.qml:327
 msgctxt "main|"
@@ -519,21 +567,23 @@ msgid ""
 "licensing issues. However, there are repositories available that you can "
 "read about"
 msgstr ""
+"Dažus multivides atskaņošanas kodekus licencēšanas dēļ openSUSE nevar "
+"iekļaut. Tomēr ir pieejami repozitoriji, par kuriem varat izlasīt"
 
 #: qrc/main.qml:329
 msgctxt "main|"
 msgid "here"
-msgstr ""
+msgstr "šeit"
 
 #: qrc/main.qml:332
 msgctxt "main|"
 msgid "Community Repositories"
-msgstr ""
+msgstr "Kopienas repozitoriji"
 
 #: qrc/main.qml:335
 msgctxt "main|"
 msgid "On"
-msgstr ""
+msgstr "Vietnē"
 
 #: qrc/main.qml:338
 msgctxt "main|"
@@ -542,3 +592,6 @@ msgid ""
 "manually vet community repositories, they have built their software against "
 "the latest version of openSUSE and should work."
 msgstr ""
+", iespējams, sastapsiet kopienas uzturētus repozitorijus. Lai gan kopienas "
+"repozitorijus mēs īpaši nepārbaudām, to programmatūra ir būvēta jaunākajai "
+"openSUSE versijai, un tai vajadzētu darboties."
